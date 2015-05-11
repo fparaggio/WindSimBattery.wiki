@@ -6,7 +6,7 @@ Internship objectives were provide to **IEA Task 31 - Wakebench** the best resul
 This mandatory test case intends to demonstrate the model ability to reproduce the analytical expressions of the predicted profiles in several cases of neutral or stratified atmosphere. The analytical expressions come from the Monin-Obukhov theory.
 ![Monin Obukhov Wakebench Testcase Domain](https://farm9.staticflickr.com/8832/17516694982_d421ef88c6.jpg)
 
-Case domain (above) and parameters (below)
+_Case domain (above) and parameters (below)_
 
 ![Monin Obukhov Wakebench Testcase Parameters](https://farm8.staticflickr.com/7775/16896331524_6625e4278c.jpg)
 
@@ -15,3 +15,9 @@ Two different types of calculation domain's vertical discretization were evaluat
 The simulations have been built coupling the two discretization at the same horizontal resolution and number of layers. In this way it has been possible compare the two discretization results at the same calculation cost (number of total cells). The goodness of the results has been assessed using the simulated roughness (zstim). This value is obtained from the equation that best approximates the theoretical results of the simulations at the outlet of the domain (point P in the case domain figure).  The simulation convergence has been assessed according to a test case specifically developed criteria, checking the stabilization of the expected results.
 
 ![Francesco Paraggio Thesis - Convergence example](https://farm6.staticflickr.com/5467/16898578813_4ddff57282.jpg)
+
+_Convergence specific case criteria developed by the author - Different horizontal and vertical resolution - roughness 0.0002 neutral case - Geometrical discretization_
+
+The grid independence has been accepted with a maximum uncertainty of 7%. The grid independence uncertainty has been estimated using a very popular method in computational fluid dynamics called Grid Convergence Index (GCI) developed by Roache (1).
+
+
