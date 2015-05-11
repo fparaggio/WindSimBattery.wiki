@@ -4,7 +4,7 @@ Copyright (c) 2012, 2013, 2014, 2015 Francesco Paraggio
 
 ***
 
-Author: Francesco Paraggio fparaggio@gmail.com
+Author: Francesco Paraggio fparaggio (at) gmail.com
 
 ***
 
