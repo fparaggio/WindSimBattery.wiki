@@ -51,3 +51,14 @@ _Automatic grid concept for varying first cell height at different roughnesses (
 
 A new WindField model has been developed in order to extract for each cell the shape parameters allowing more control of the generated grid. A smoothing algorithm for the first cell height maps has been developed in the case of the roughness changes would generate extremely deformed cells such as to affect the convergence of the simulation.
 
+### 1.2.2 Askervein Hill 
+The famous test case has been addressed by using the automatic grid according to the methodology described in the previous chapter. Height of the domain and the height of the boundary layer have been set to 500 meters above the highest terrain point, and an grid independence study has been performed for a domain of about 6 X 6 km ensuring a buffer of 2 km around all the measuring points.
+
+![Francesco Paraggio Thesis - Automatic Gridding Concept extrapolation](https://farm8.staticflickr.com/7684/17516688042_9b4c96f2e9.jpg)
+
+_Askervein Hill map and anemometer positions_
+
+The convergence of the simulations has been evaluated according to a test case specifically developed criteria, which evaluate the speedup stabilization on all anemometers of the run.
+
+![Francesco Paraggio Thesis - Askervein Hill results](https://farm9.staticflickr.com/8707/16898570403_137f3faab1.jpg)
+
