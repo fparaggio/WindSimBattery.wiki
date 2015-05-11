@@ -1,4 +1,4 @@
-During my internship at [WindSim](www.windsim.com) in order to define a [VV&UQ strategy as defined by the Wakebench Task 31](https://github.com/fparaggio/WindSimBattery/wiki/Development-of-an-automatic-grid-for-the-CFD-model-WindSim), it has been necessary to perform several sensitivity analysis for each test case. This required the implementation of software tools that would make easier the launch and the post-processing of a large number of simulations automatically. 
+During my internship at [WindSim](http://www.windsim.com) in order to define a [VV&UQ strategy as defined by the Wakebench Task 31](https://github.com/fparaggio/WindSimBattery/wiki/Development-of-an-automatic-grid-for-the-CFD-model-WindSim), it has been necessary to perform several sensitivity analysis for each test case. This required the implementation of software tools that would make easier the launch and the post-processing of a large number of simulations automatically. 
 
 All the software was written in C# by following the [Test Driven Development methodology](http://en.wikipedia.org/wiki/Test-driven_development). 
 
