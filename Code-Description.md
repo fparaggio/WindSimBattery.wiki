@@ -1,6 +1,10 @@
-# 2.1 DEVELOPED CODE
 In order to define a VV&UQ strategy as defined by the Wakebench Task 31, it has been necessary to perform several sensitivity analysis for each test case. This required the implementation of software tools that would make easier the launch and the post-processing of a large number of simulations automatically. 
 All the software was written in C# by following the Test Driven Development methodology. Test coverage reached is almost 80% of the code. A brief description of all developed components follows and **a more detailed description is available upon request**.
+
+Most of the developed code has been released under the [GNU AFFERO GENERAL PUBLIC LICENSE  Version 3](http://www.gnu.org/licenses/agpl-3.0-standalone.html)
+![My Unicorn](http://www.gnu.org/graphics/agplv3-155x51.png)
+
+
 
 ## 2.1.1 Test Battery
 The tool named Test Battery developed by the author of this report, works in this way:
