@@ -2,9 +2,9 @@ In order to define a [VV&UQ strategy as defined by the Wakebench Task 31](https:
 All the software was written in C# by following the Test Driven Development methodology. Test coverage reached is almost 80% of the code. A brief description of all developed components follows and **a more detailed description is available upon request**.
 
 Most of the developed code has been released under the [GNU AFFERO GENERAL PUBLIC LICENSE  Version 3](http://www.gnu.org/licenses/agpl-3.0-standalone.html)
-![My Unicorn](http://www.gnu.org/graphics/agplv3-155x51.png)
+![AGPLV3](http://www.gnu.org/graphics/agplv3-155x51.png)
 
-
+Please note that the git repository contain different branches - the code still need to be better organized. Please contact the author for further infos.
 
 ### 2.1.1 Test Battery
 The tool named Test Battery developed by the author of this report, works in this way:
