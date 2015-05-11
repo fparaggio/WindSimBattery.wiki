@@ -2,7 +2,7 @@ During my internship at [WindSim](http://www.windsim.com) in order to define a [
 
 All the software was written in C# by following the [Test Driven Development methodology](http://en.wikipedia.org/wiki/Test-driven_development). 
 
-A brief description of all developed components follows and **a more detailed description is available upon request**. Feel free to contact me at fparaggio (at) gmail.com .
+A brief description of all developed components follows. Feel free to contact me at fparaggio (at) gmail.com for any further info and consulting.
 
 Most of the developed code has been released under the [GNU AFFERO GENERAL PUBLIC LICENSE  Version 3](http://www.gnu.org/licenses/agpl-3.0-standalone.html)
 ![AGPLV3](http://www.gnu.org/graphics/agplv3-155x51.png)
