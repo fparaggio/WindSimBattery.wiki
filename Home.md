@@ -20,4 +20,14 @@ _Convergence specific case criteria developed by the author - Different horizont
 
 The grid independence has been accepted with a maximum uncertainty of 7%. The grid independence uncertainty has been estimated using a very popular method in computational fluid dynamics called Grid Convergence Index (GCI) developed by Roache (1).
 
+![Francesco Paraggio Thesis - Grid independence check example 2](https://farm8.staticflickr.com/7798/17516691992_ed8d94c045.jpg)
+
+_Grid independence check for different first cell above the ground height cases - roughness 0.0002 neutral case - Geometrical discretization_
+
+The parametric analysis highlighted three important aspects:
+
+* The horizontal resolution ratio impact on the results quality an order of magnitude lower than the vertical resolution.
+* Results quality strongly depends on the height of the first cell above the ground.
+* Best results are carried using an height of the first cell almost 6 times the roughness height.
+* The results dependence on the height of the first cell of the grid above the ground highlight a strong dependence on the wall functions.
 
