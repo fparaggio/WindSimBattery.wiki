@@ -14,4 +14,7 @@ The simulation is interrupted every certain number of sweeps to check the conver
 
 Once the simulation has reached the convergence criteria the required profiles are extracted and written to an excel output file. 
 
-All the results are easily accessible in an Excel spreadsheet and comparable with all the parameters of their simulations. A diagram that describes the test battery operation is in the next page.
+All the results are easily accessible in an Excel spreadsheet and comparable with all the parameters of their simulations. A diagram that describes the test battery operation is below.
+
+![Francesco Paraggio Test Battery](https://farm9.staticflickr.com/8854/17331087968_e8a1ac712c.jpg)
+
