@@ -3,8 +3,8 @@ Internship objectives were provide to **IEA Task 31 - Wakebench** the best resul
 
 A general description of the code is available [here](https://github.com/fparaggio/WindSimBattery/wiki/Code-Description) 
 
-## 1.2 TESTCASE RESULT
-### 1.2.1 Monin-Obukhov
+### 1.2 TESTCASE RESULT
+#### 1.2.1 Monin-Obukhov
 This mandatory test case intends to demonstrate the model ability to reproduce the analytical expressions of the predicted profiles in several cases of neutral or stratified atmosphere. The analytical expressions come from the Monin-Obukhov theory.
 ![Monin Obukhov Wakebench Testcase Domain](https://farm9.staticflickr.com/8832/17516694982_d421ef88c6.jpg)
 
@@ -20,7 +20,7 @@ The simulations have been built coupling the two discretization at the same hori
 
 _Convergence specific case criteria developed by the author - Different horizontal and vertical resolution - roughness 0.0002 neutral case - Geometrical discretization_
 
-The grid independence has been accepted with a maximum uncertainty of 7%. The grid independence uncertainty has been estimated using a very popular method in computational fluid dynamics called Grid Convergence Index (GCI) developed by Roache (1).
+The grid independence has been evaluated using a very popular method in computational fluid dynamics called Grid Convergence Index (GCI) developed by Roache [P. J. Roache (1997), Quantification of uncertainty in computational fluid dynamics, Annual Review of Fluid Mechanics Vol. 29: 123-160].
 
 ![Francesco Paraggio Thesis - Grid independence check example 2](https://farm8.staticflickr.com/7798/17516691992_ed8d94c045.jpg)
 
@@ -53,7 +53,7 @@ _Automatic grid concept for varying first cell height at different roughnesses (
 
 A new WindField model has been developed in order to extract for each cell the shape parameters allowing more control of the generated grid. A smoothing algorithm for the first cell height maps has been developed in the case of the roughness changes would generate extremely deformed cells such as to affect the convergence of the simulation.
 
-### 1.2.2 Askervein Hill 
+#### 1.2.2 Askervein Hill 
 The famous test case has been addressed by using the automatic grid according to the methodology described in the previous chapter. Height of the domain and the height of the boundary layer have been set to 500 meters above the highest terrain point, and an grid independence study has been performed for a domain of about 6 X 6 km ensuring a buffer of 2 km around all the measuring points.
 
 ![Francesco Paraggio Thesis - Automatic Gridding Concept extrapolation](https://farm9.staticflickr.com/8886/17492502076_d1a800ec69.jpg)
