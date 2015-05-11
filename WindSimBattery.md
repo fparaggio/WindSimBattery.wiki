@@ -1,13 +1,13 @@
 During my internship at [WindSim](http://www.windsim.com) in order to define a [VV&UQ strategy as defined by the Wakebench Task 31](https://github.com/fparaggio/WindSimBattery/wiki/Development-of-an-automatic-grid-for-the-CFD-model-WindSim), it has been necessary to perform several sensitivity analysis for each test case. This required the implementation of software tools that would make easier the launch and the post-processing of a large number of simulations automatically. 
 
-All the software was written in C# by following the [Test Driven Development methodology](http://en.wikipedia.org/wiki/Test-driven_development). 
-
-A brief description of all developed components follows. Feel free to contact me at fparaggio (at) gmail.com for any further info and consulting.
+All the software has been written in C# following the [Test Driven Development methodology](http://en.wikipedia.org/wiki/Test-driven_development). 
 
 Most of the developed code has been released under the [GNU AFFERO GENERAL PUBLIC LICENSE  Version 3](http://www.gnu.org/licenses/agpl-3.0-standalone.html)
 ![AGPLV3](http://www.gnu.org/graphics/agplv3-155x51.png)
 
-Please note that the [git repository](https://github.com/fparaggio/WindSimBattery) contain three different branches that should be merged. This allowed a very fast delivery of the thesis project on a single user perspective.  Please contact the author for further infos.
+A brief description of all developed components follows. Feel free to contact me at fparaggio (at) gmail.com for any further info and consulting.
+
+**Please note** that the [git repository](https://github.com/fparaggio/WindSimBattery) contain three different branches that should be merged. This allowed a very fast delivery of the thesis project on a single user perspective.  Please contact the author for further infos.
 
 ### 2.1.1 WindSimBattery
 The tool named WindsimBattery developed by the author of this report, works in this way:
