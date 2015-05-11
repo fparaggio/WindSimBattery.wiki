@@ -31,3 +31,23 @@ The parametric analysis highlighted three important aspects:
 * Best results are carried using an height of the first cell almost 6 times the roughness height.
 * The results dependence on the height of the first cell of the grid above the ground highlight a strong dependence on the wall functions.
 
+![Francesco Paraggio Thesis - UCRT example](https://farm8.staticflickr.com/7765/17331302500_5a01ef829e.jpg)
+
+_Ucrt (above) and TKE (below) profiles for different first cell above the ground height - roughness 0.0002 neutral case_ 
+
+![Francesco Paraggio Thesis - TKE example](https://farm9.staticflickr.com/8721/17492503786_e10e99495d.jpg)
+
+The results have been extended on broader range of roughnesses and the height of first cell trend that optimizes the results has been extrapolated.
+
+![Francesco Paraggio Thesis - First cell height extrapolation](https://farm8.staticflickr.com/7691/17492503586_57b6ba29f2.jpg)
+
+_Height of first cell giving the best result for different roughnesses_
+
+An automatic grid procedure has been developed as experimental application of the above results. The developed software generate a grid that optimizes the application of the height of first cell above in a roughness variable domain.
+
+![Francesco Paraggio Thesis - Automatic Gridding Concept extrapolation](https://farm8.staticflickr.com/7684/17516688042_9b4c96f2e9.jpg)
+
+_Automatic grid concept for varying first cell height at different roughnesses (two different green tones)_
+
+A new WindField model has been developed in order to extract for each cell the shape parameters allowing more control of the generated grid. A smoothing algorithm for the first cell height maps has been developed in the case of the roughness changes would generate extremely deformed cells such as to affect the convergence of the simulation.
+
