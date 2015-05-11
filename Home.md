@@ -1,6 +1,9 @@
 # Development of an automatic grid for the CFD model WindSim 
 ## 1.1 OBJECTIVES
 Internship objectives were provide to **IEA Task 31 - Wakebench** the best result possible and highlight a wind and wakes simulation quality-checked procedure.  The project was organized in test cases benchmark exercises. The author has been asked to design an evaluation strategy that shows that the model is formulated properly and provides an accurate representation of the real world from the point of view of the intended uses of the model.
+
+A general description of the code is available [here](https://github.com/fparaggio/WindSimBattery/wiki/Code-Description) 
+
 ## 1.2 TESTCASE RESULT
 ### 1.2.1 Monin-Obukhov
 This mandatory test case intends to demonstrate the model ability to reproduce the analytical expressions of the predicted profiles in several cases of neutral or stratified atmosphere. The analytical expressions come from the Monin-Obukhov theory.
