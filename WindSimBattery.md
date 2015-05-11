@@ -7,7 +7,7 @@ A brief description of all developed components follows and **a more detailed de
 Most of the developed code has been released under the [GNU AFFERO GENERAL PUBLIC LICENSE  Version 3](http://www.gnu.org/licenses/agpl-3.0-standalone.html)
 ![AGPLV3](http://www.gnu.org/graphics/agplv3-155x51.png)
 
-Please note that the git repository contain different branches - the code still need to be better organized. Please contact the author for further infos.
+Please note that the git repository contain three different branches that should be merged. This allowed a very fast delivery of the thesis project on a single user perspective.  Please contact the author for further infos.
 
 ### 2.1.1 WindSimBattery
 The tool named WindsimBattery developed by the author of this report, works in this way:
