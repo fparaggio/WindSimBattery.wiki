@@ -9,3 +9,9 @@ This mandatory test case intends to demonstrate the model ability to reproduce t
 Case domain (above) and parameters (below)
 
 ![Monin Obukhov Wakebench Testcase Parameters](https://farm8.staticflickr.com/7775/16896331524_6625e4278c.jpg)
+
+Two different types of calculation domain's vertical discretization were evaluated using the arithmetic and geometric progressions. A grid sensitivity study has been carried out for both the above discretization. 
+
+The simulations have been built coupling the two discretization at the same horizontal resolution and number of layers. In this way it has been possible compare the two discretization results at the same calculation cost (number of total cells). The goodness of the results has been assessed using the simulated roughness (zstim). This value is obtained from the equation that best approximates the theoretical results of the simulations at the outlet of the domain (point P in the case domain figure).  The simulation convergence has been assessed according to a test case specifically developed criteria, checking the stabilization of the expected results.
+
+![Francesco Paraggio Thesis - Convergence example](https://farm6.staticflickr.com/5467/16898578813_4ddff57282.jpg)
