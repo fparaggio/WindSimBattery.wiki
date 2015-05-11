@@ -54,7 +54,7 @@ A new WindField model has been developed in order to extract for each cell the s
 ### 1.2.2 Askervein Hill 
 The famous test case has been addressed by using the automatic grid according to the methodology described in the previous chapter. Height of the domain and the height of the boundary layer have been set to 500 meters above the highest terrain point, and an grid independence study has been performed for a domain of about 6 X 6 km ensuring a buffer of 2 km around all the measuring points.
 
-![Francesco Paraggio Thesis - Automatic Gridding Concept extrapolation](https://farm8.staticflickr.com/7684/17516688042_9b4c96f2e9.jpg)
+![Francesco Paraggio Thesis - Automatic Gridding Concept extrapolation](https://farm9.staticflickr.com/8886/17492502076_d1a800ec69.jpg)
 
 _Askervein Hill map and anemometer positions_
 
@@ -62,3 +62,5 @@ The convergence of the simulations has been evaluated according to a test case s
 
 ![Francesco Paraggio Thesis - Askervein Hill results](https://farm9.staticflickr.com/8707/16898570403_137f3faab1.jpg)
 
+Askervein Hill test case first results - Anemometers line AA
+The automatic grid appears to offer promising results such as to encourage further analysis. For its commercial application a more extensive validation and verification of stability of the results need to be verified. Unfortunately it was not possible to compare the results with the standard WindSim automatic grid.
