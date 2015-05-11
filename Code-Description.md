@@ -6,8 +6,8 @@ Most of the developed code has been released under the [GNU AFFERO GENERAL PUBLI
 
 Please note that the git repository contain different branches - the code still need to be better organized. Please contact the author for further infos.
 
-### 2.1.1 Test Battery
-The tool named Test Battery developed by the author of this report, works in this way:
+### 2.1.1 WindSimBattery
+The tool named WindsimBattery developed by the author of this report, works in this way:
 * The user creates a "reference project" using the software WindSim, initializing the main parameters and maps
 * The user initializes the number of simulations to be performed, the specific parameters of each simulation, the domain extension, the characteristics of the grid for each simulation in an excel sheet. Further the coordinates where it is interested in getting the vertical profiles of the simulated variables are needed.
 * The test battery creates a new project for each simulation defined in the excel file, generate the files for the grid (.bws), save the parameters into this new project file and start the simulation. 
