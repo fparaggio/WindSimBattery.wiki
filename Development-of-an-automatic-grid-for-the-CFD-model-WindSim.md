@@ -1,4 +1,4 @@
-Master Thesis project developed during a 5 month internship at [WindSim](www.windsim.com) 
+Master Thesis project developed during a 5 month internship at [WindSim](http://www.windsim.com) 
 
 ### 1.1 OBJECTIVES
 Internship objectives were provide to [IEA Task 31 - Wakebench](http://www.ieawind.org/task_31.html) the best result possible and highlight a wind and wakes simulation quality-checked procedure.  The project was organized in test cases benchmark exercises. The author has been asked to design an evaluation strategy that shows that the model is formulated properly and provides an accurate representation of the real world from the point of view of the intended uses of the model.
