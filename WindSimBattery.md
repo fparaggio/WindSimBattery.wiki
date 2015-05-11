@@ -1,11 +1,11 @@
 During my internship at [WindSim](http://www.windsim.com) in order to define a [VV&UQ strategy as defined by the Wakebench Task 31](https://github.com/fparaggio/WindSimBattery/wiki/Development-of-an-automatic-grid-for-the-CFD-model-WindSim), it has been necessary to perform several sensitivity analysis for each test case. This required the implementation of software tools that would make easier the launch and the post-processing of a large number of simulations automatically. 
 
-Despite I repute that the most proper language to deal with wind data is Python ([see here some parsers I developed during the internship](https://github.com/fparaggio/Python-WindSim)) all the software has been written in C#. This allowed a better integration with the WindSim team and development plan.
+All the software has been written in C# following the [Test Driven Development methodology](http://en.wikipedia.org/wiki/Test-driven_development).
 
-Most of the developed code has been released under the [GNU AFFERO GENERAL PUBLIC LICENSE  Version 3](http://www.gnu.org/licenses/agpl-3.0-standalone.html)
+Some further [small code](https://github.com/fparaggio/Python-WindSim) has been developed using Python.
+
+All the developed code has been released under the [GNU AFFERO GENERAL PUBLIC LICENSE  Version 3](http://www.gnu.org/licenses/agpl-3.0-standalone.html)
 ![AGPLV3](http://www.gnu.org/graphics/agplv3-155x51.png)
-
-The code has been developed following the [Test Driven Development methodology](http://en.wikipedia.org/wiki/Test-driven_development).
 
 A brief description of all developed components follows. Feel free to contact me at fparaggio (at) gmail.com for any further info and consulting.
 
