@@ -4,4 +4,6 @@ Internship objectives were provide to **IEA Task 31 - Wakebench** the best resul
 ## 1.2 TESTCASE RESULT
 ### 1.2.1 Monin-Obukhov
 This mandatory test case intends to demonstrate the model ability to reproduce the analytical expressions of the predicted profiles in several cases of neutral or stratified atmosphere. The analytical expressions come from the Monin-Obukhov theory.
-![Monin Obukhov Wakebench Testcase](https://farm9.staticflickr.com/8832/17516694982_d421ef88c6.jpg)
+![Monin Obukhov Wakebench Testcase Domain](https://farm9.staticflickr.com/8832/17516694982_d421ef88c6.jpg)
+Case domain (above) and parameters (below)
+![Monin Obukhov Wakebench Testcase Parameters](https://farm8.staticflickr.com/7775/16896331524_6625e4278c.jpg)
