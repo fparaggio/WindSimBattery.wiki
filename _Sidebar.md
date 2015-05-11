@@ -1,0 +1,1 @@
+<a href="http://u.fsf.org/16e"><img src="//static.fsf.org/nosvn/images/badges/fsfs_icons_beige-bg.png" alt="Free Software, Free Society"></a>
