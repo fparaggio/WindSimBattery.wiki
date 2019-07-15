@@ -1,7 +1,7 @@
 Master Thesis project developed during a 5 month internship at [WindSim](http://www.windsim.com) 
 
 ### 1.1 OBJECTIVES
-Internship objectives were provide to [IEA Task 31 - Wakebench](http://www.ieawind.org/task_31.html) the best result possible and highlight a wind and wakes simulation quality-checked procedure.  The project was organized in test cases benchmark exercises. The author has been asked to design an evaluation strategy that shows that the model is formulated properly and provides an accurate representation of the real world from the point of view of the intended uses of the model.
+Internship objectives were provide to [IEA Task 31 - Wakebench](https://community.ieawind.org/task31/home) the best result possible and highlight a wind and wakes simulation quality-checked procedure.  The project was organized in test cases benchmark exercises. The author has been asked to design an evaluation strategy that shows that the model is formulated properly and provides an accurate representation of the real world from the point of view of the intended uses of the model.
 
 This project required the implementation of software tools that would make easier the launch and the post-processing of a large number of simulations automatically. A general description of the code is available [here](https://github.com/fparaggio/WindSimBattery/wiki/WindSimBattery) 
 
